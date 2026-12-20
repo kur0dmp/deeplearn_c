@@ -1,0 +1,1705 @@
+{
+  "audit": {
+    "shape": [
+      2830743,
+      79
+    ],
+    "raw_captures": {
+      "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+        "BENIGN": 97718,
+        "DDoS": 128027
+      },
+      "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+        "BENIGN": 127537,
+        "PortScan": 158930
+      },
+      "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+        "BENIGN": 189067,
+        "Bot": 1966
+      },
+      "Monday-WorkingHours.pcap_ISCX.csv": {
+        "BENIGN": 529918
+      },
+      "Wednesday-workingHours.pcap_ISCX.csv": {
+        "BENIGN": 440031,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      },
+      "Tuesday-WorkingHours.pcap_ISCX.csv": {
+        "BENIGN": 432074,
+        "FTP Patator": 7938,
+        "SSH Patator": 5897
+      },
+      "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+        "BENIGN": 288566,
+        "Infiltration": 36
+      },
+      "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+        "BENIGN": 168186,
+        "Web Attack Brute Force": 1507,
+        "Web Attack XSS": 652,
+        "Web Attack Sql Injection": 21
+      }
+    },
+    "raw_labels": {
+      "BENIGN": 2273097,
+      "DDoS": 128027,
+      "PortScan": 158930,
+      "Bot": 1966,
+      "DoS slowloris": 5796,
+      "DoS Slowhttptest": 5499,
+      "DoS Hulk": 231073,
+      "DoS GoldenEye": 10293,
+      "Heartbleed": 11,
+      "FTP Patator": 7938,
+      "SSH Patator": 5897,
+      "Infiltration": 36,
+      "Web Attack Brute Force": 1507,
+      "Web Attack XSS": 652,
+      "Web Attack Sql Injection": 21
+    },
+    "invalid": {
+      "NaN": {
+        "Flow Bytes/s": 1358
+      },
+      "+Inf": {
+        "Flow Bytes/s": 1509,
+        "Flow Packets/s": 2867
+      },
+      "-Inf": {}
+    },
+    "constant": [
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate"
+    ],
+    "near_constant": {
+      "Fwd URG Flags": 2830428,
+      "RST Flag Count": 2830057,
+      "CWE Flag Count": 2830428,
+      "ECE Flag Count": 2830054
+    },
+    "raw_duplicate_rows": 308381,
+    "capture_groups": {
+      "Train": [
+        "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+        "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+        "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+        "Monday-WorkingHours.pcap_ISCX.csv",
+        "Wednesday-workingHours.pcap_ISCX.csv"
+      ],
+      "Validation": [
+        "Tuesday-WorkingHours.pcap_ISCX.csv"
+      ],
+      "Test": [
+        "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+        "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+      ]
+    },
+    "raw_splits": {
+      "Train": {
+        "BENIGN": 1384271,
+        "DDoS": 128027,
+        "PortScan": 158930,
+        "Bot": 1966,
+        "DoS slowloris": 5796,
+        "DoS Slowhttptest": 5499,
+        "DoS Hulk": 231073,
+        "DoS GoldenEye": 10293,
+        "Heartbleed": 11
+      },
+      "Validation": {
+        "BENIGN": 432074,
+        "FTP Patator": 7938,
+        "SSH Patator": 5897
+      },
+      "Test": {
+        "BENIGN": 456752,
+        "Infiltration": 36,
+        "Web Attack Brute Force": 1507,
+        "Web Attack XSS": 652,
+        "Web Attack Sql Injection": 21
+      }
+    },
+    "dedup": {
+      "Train": {
+        "within": 393282,
+        "ambiguous_unique": 88,
+        "cross": 0
+      },
+      "Validation": {
+        "within": 56042,
+        "ambiguous_unique": 0,
+        "cross": 16258
+      },
+      "Test": {
+        "within": 102514,
+        "ambiguous_unique": 0,
+        "cross": 28935
+      }
+    },
+    "clean_splits": {
+      "Train": {
+        "BENIGN": 1207410,
+        "DDoS": 128015,
+        "PortScan": 1957,
+        "Bot": 1429,
+        "DoS slowloris": 5384,
+        "DoS Slowhttptest": 5228,
+        "DoS Hulk": 172776,
+        "DoS GoldenEye": 10286,
+        "Heartbleed": 11
+      },
+      "Validation": {
+        "BENIGN": 364457,
+        "FTP Patator": 5933,
+        "SSH Patator": 3219
+      },
+      "Test": {
+        "BENIGN": 325340,
+        "Infiltration": 36,
+        "Web Attack Brute Force": 1470,
+        "Web Attack XSS": 652,
+        "Web Attack Sql Injection": 21
+      }
+    },
+    "feature_shift": {
+      "Train": {
+        "Flow Duration": {
+          "0": [
+            51599.0,
+            63569612.20000009
+          ],
+          "1": [
+            71302719.5,
+            99750454.5
+          ]
+        },
+        "Total Fwd Packets": {
+          "0": [
+            2.0,
+            15.0
+          ],
+          "1": [
+            5.0,
+            8.0
+          ]
+        },
+        "Flow Packets/s": {
+          "0": [
+            65.8913451718,
+            25000.0
+          ],
+          "1": [
+            0.179856216,
+            140.87749190000005
+          ]
+        }
+      },
+      "Validation": {
+        "Flow Duration": {
+          "0": [
+            52148.0,
+            62986330.400000036
+          ],
+          "1": [
+            9113798.0,
+            12662207.0
+          ]
+        },
+        "Total Fwd Packets": {
+          "0": [
+            2.0,
+            17.0
+          ],
+          "1": [
+            9.0,
+            21.0
+          ]
+        },
+        "Flow Packets/s": {
+          "0": [
+            67.78174279,
+            23255.81395
+          ],
+          "1": [
+            4.0643604415,
+            13215.85903
+          ]
+        }
+      },
+      "Test": {
+        "Flow Duration": {
+          "0": [
+            52450.5,
+            65688492.70000004
+          ],
+          "1": [
+            5494269.0,
+            5988829.4
+          ]
+        },
+        "Total Fwd Packets": {
+          "0": [
+            2.0,
+            17.0
+          ],
+          "1": [
+            3.0,
+            4.0
+          ]
+        },
+        "Flow Packets/s": {
+          "0": [
+            65.48895692,
+            24390.2439
+          ],
+          "1": [
+            0.740873412,
+            8.7101517604
+          ]
+        }
+      }
+    },
+    "overlap": {
+      "Train/Validation": 0,
+      "Train/Test": 0,
+      "Validation/Test": 0
+    },
+    "retained": [
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean",
+      "Fwd Packet Length Std",
+      "Bwd Packet Length Max",
+      "Bwd Packet Length Min",
+      "Bwd Packet Length Mean",
+      "Bwd Packet Length Std",
+      "Flow Bytes/s",
+      "Flow Packets/s",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Flow IAT Max",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Mean",
+      "Fwd IAT Std",
+      "Fwd IAT Max",
+      "Fwd IAT Min",
+      "Bwd IAT Total",
+      "Bwd IAT Mean",
+      "Bwd IAT Std",
+      "Bwd IAT Max",
+      "Bwd IAT Min",
+      "Fwd PSH Flags",
+      "Fwd Header Length",
+      "Bwd Header Length",
+      "Fwd Packets/s",
+      "Bwd Packets/s",
+      "Min Packet Length",
+      "Max Packet Length",
+      "Packet Length Mean",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "FIN Flag Count",
+      "SYN Flag Count",
+      "RST Flag Count",
+      "PSH Flag Count",
+      "ACK Flag Count",
+      "URG Flag Count",
+      "ECE Flag Count",
+      "Down/Up Ratio",
+      "Average Packet Size",
+      "Avg Fwd Segment Size",
+      "Avg Bwd Segment Size",
+      "Subflow Fwd Packets",
+      "Subflow Fwd Bytes",
+      "Subflow Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "act_data_pkt_fwd",
+      "min_seg_size_forward",
+      "Active Mean",
+      "Active Std",
+      "Active Max",
+      "Active Min",
+      "Idle Mean",
+      "Idle Std",
+      "Idle Max",
+      "Idle Min"
+    ],
+    "dropped": [
+      "Bwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "CWE Flag Count",
+      "Destination Port",
+      "Fwd Avg Bulk Rate",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Header Length.1",
+      "Fwd URG Flags"
+    ],
+    "train_constant": [
+      "Bwd PSH Flags",
+      "Fwd URG Flags",
+      "Bwd URG Flags",
+      "CWE Flag Count",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate"
+    ],
+    "fit_labels": {
+      "BENIGN": 78787,
+      "DDoS": 8353,
+      "PortScan": 128,
+      "Bot": 93,
+      "DoS slowloris": 351,
+      "DoS Slowhttptest": 341,
+      "DoS Hulk": 11274,
+      "DoS GoldenEye": 671,
+      "Heartbleed": 1
+    },
+    "rate_cut": 22598.87006
+  },
+  "models": {
+    "Logistic Regression": {
+      "config": "5",
+      "train_s": 2.0602804999998625,
+      "latency_ms": 0.17244999935428496,
+      "cutoff": 1.00001,
+      "validation": {
+        "AP": 0.05431591355308616,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49380001246500993,
+        "Weighted F1": 0.963407579276517,
+        "FPR": 0.0,
+        "matrix": [
+          364457,
+          0,
+          9152,
+          0
+        ]
+      },
+      "test": {
+        "AP": 0.021703248019417493,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49833118636642826,
+        "Weighted F1": 0.990031528994982,
+        "FPR": 0.0,
+        "matrix": [
+          325340,
+          0,
+          2179,
+          0
+        ]
+      },
+      "shifted": {
+        "AP": 0.003581909184645799,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.4993294008880555,
+        "Weighted F1": 0.9959835909417043,
+        "FPR": 0.0,
+        "matrix": [
+          38347,
+          0,
+          103,
+          0
+        ]
+      },
+      "subgroup": {
+        "BENIGN": [
+          0,
+          325340
+        ],
+        "Infiltration": [
+          0,
+          36
+        ],
+        "Web Attack Brute Force": [
+          0,
+          1470
+        ],
+        "Web Attack Sql Injection": [
+          0,
+          21
+        ],
+        "Web Attack XSS": [
+          0,
+          652
+        ]
+      }
+    },
+    "Histogram Boosting": {
+      "config": "depth=5, leaf=32",
+      "train_s": 2.373503300000266,
+      "latency_ms": 4.361899999821617,
+      "cutoff": 0.19,
+      "validation": {
+        "AP": 0.12749786010283995,
+        "Precision": 0.016577060931899642,
+        "Recall": 0.004042832167832168,
+        "Macro F1": 0.4955650184350315,
+        "Weighted F1": 0.9606692357622872,
+        "FPR": 0.0060226583657331315,
+        "matrix": [
+          362262,
+          2195,
+          9115,
+          37
+        ]
+      },
+      "test": {
+        "AP": 0.1554151029185612,
+        "Precision": 0.2254735308402137,
+        "Recall": 0.8522257916475448,
+        "Macro F1": 0.6731029164572323,
+        "Weighted F1": 0.9853933718891604,
+        "FPR": 0.019607180180734003,
+        "matrix": [
+          318961,
+          6379,
+          322,
+          1857
+        ]
+      },
+      "shifted": {
+        "AP": 0.005448327046115113,
+        "Precision": 0.0050682261208577,
+        "Recall": 0.2524271844660194,
+        "Macro F1": 0.4688221258238776,
+        "Weighted F1": 0.9252487863687981,
+        "FPR": 0.13310037291052756,
+        "matrix": [
+          33243,
+          5104,
+          77,
+          26
+        ]
+      },
+      "subgroup": {
+        "BENIGN": [
+          6379,
+          325340
+        ],
+        "Infiltration": [
+          1,
+          36
+        ],
+        "Web Attack Brute Force": [
+          1243,
+          1470
+        ],
+        "Web Attack Sql Injection": [
+          8,
+          21
+        ],
+        "Web Attack XSS": [
+          605,
+          652
+        ]
+      }
+    },
+    "MLP 42": {
+      "config": [
+        0.0004,
+        0.001
+      ],
+      "history": [
+        [
+          1,
+          0.44959382775143414,
+          0.03260247781144932
+        ],
+        [
+          2,
+          0.1607830922781934,
+          0.06705233205691938
+        ],
+        [
+          3,
+          0.12195508984394944,
+          0.07823632218445653
+        ],
+        [
+          4,
+          0.10637628284104139,
+          0.08483845365297205
+        ],
+        [
+          5,
+          0.09223188394262731,
+          0.06874910264070831
+        ],
+        [
+          6,
+          0.08520245405314886,
+          0.06359114734201156
+        ],
+        [
+          7,
+          0.0769202738198183,
+          0.05357891977752908
+        ]
+      ],
+      "best_epoch": 4,
+      "params": 8257,
+      "pos_weight": 3.7142655100886293,
+      "selection_ap": 0.08483845365297205,
+      "train_s": 5.075284699999429,
+      "latency_ms": 0.7140499997149163,
+      "cutoff": 1.00001,
+      "validation": {
+        "AP": 0.08483845365297205,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49380001246500993,
+        "Weighted F1": 0.963407579276517,
+        "FPR": 0.0,
+        "matrix": [
+          364457,
+          0,
+          9152,
+          0
+        ]
+      },
+      "test": {
+        "AP": 0.03986570486798345,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49833118636642826,
+        "Weighted F1": 0.990031528994982,
+        "FPR": 0.0,
+        "matrix": [
+          325340,
+          0,
+          2179,
+          0
+        ]
+      },
+      "shifted": {
+        "AP": 0.002839056318327842,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.4993294008880555,
+        "Weighted F1": 0.9959835909417043,
+        "FPR": 0.0,
+        "matrix": [
+          38347,
+          0,
+          103,
+          0
+        ]
+      },
+      "subgroup": {
+        "BENIGN": [
+          0,
+          325340
+        ],
+        "Infiltration": [
+          0,
+          36
+        ],
+        "Web Attack Brute Force": [
+          0,
+          1470
+        ],
+        "Web Attack Sql Injection": [
+          0,
+          21
+        ],
+        "Web Attack XSS": [
+          0,
+          652
+        ]
+      }
+    },
+    "MLP 1024": {
+      "config": [
+        0.0004,
+        0.001
+      ],
+      "history": [
+        [
+          1,
+          0.4140538769439334,
+          0.02861918069600688
+        ],
+        [
+          2,
+          0.16359067747228237,
+          0.07227903094551422
+        ],
+        [
+          3,
+          0.11989770959393486,
+          0.08597023900465811
+        ],
+        [
+          4,
+          0.10048508528581597,
+          0.07890159093242685
+        ],
+        [
+          5,
+          0.08921029051866439,
+          0.07457382458663184
+        ],
+        [
+          6,
+          0.08103219371668514,
+          0.06376625950533421
+        ]
+      ],
+      "best_epoch": 3,
+      "params": 8257,
+      "pos_weight": 3.7142655100886293,
+      "selection_ap": 0.08597023900465811,
+      "train_s": 4.370890299999701,
+      "latency_ms": 0.9584000003997062,
+      "cutoff": 1.00001,
+      "validation": {
+        "AP": 0.08597023900465811,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49380001246500993,
+        "Weighted F1": 0.963407579276517,
+        "FPR": 0.0,
+        "matrix": [
+          364457,
+          0,
+          9152,
+          0
+        ]
+      },
+      "test": {
+        "AP": 0.04746480128538119,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49833118636642826,
+        "Weighted F1": 0.990031528994982,
+        "FPR": 0.0,
+        "matrix": [
+          325340,
+          0,
+          2179,
+          0
+        ]
+      },
+      "shifted": {
+        "AP": 0.003533782300722007,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.4993294008880555,
+        "Weighted F1": 0.9959835909417043,
+        "FPR": 0.0,
+        "matrix": [
+          38347,
+          0,
+          103,
+          0
+        ]
+      },
+      "subgroup": {
+        "BENIGN": [
+          0,
+          325340
+        ],
+        "Infiltration": [
+          0,
+          36
+        ],
+        "Web Attack Brute Force": [
+          0,
+          1470
+        ],
+        "Web Attack Sql Injection": [
+          0,
+          21
+        ],
+        "Web Attack XSS": [
+          0,
+          652
+        ]
+      }
+    },
+    "MLP 2026": {
+      "config": [
+        0.0004,
+        0.001
+      ],
+      "history": [
+        [
+          1,
+          0.4043260066749146,
+          0.04590826451962469
+        ],
+        [
+          2,
+          0.15276838505175352,
+          0.06480978421973779
+        ],
+        [
+          3,
+          0.1164016810472433,
+          0.06088808824073577
+        ],
+        [
+          4,
+          0.10009751629100852,
+          0.05454559710360378
+        ],
+        [
+          5,
+          0.09040150126361157,
+          0.045505935623540925
+        ]
+      ],
+      "best_epoch": 2,
+      "params": 8257,
+      "pos_weight": 3.7142655100886293,
+      "selection_ap": 0.06480978421973779,
+      "train_s": 3.682380799999919,
+      "latency_ms": 0.7519499999943946,
+      "cutoff": 1.00001,
+      "validation": {
+        "AP": 0.06480978421973779,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49380001246500993,
+        "Weighted F1": 0.963407579276517,
+        "FPR": 0.0,
+        "matrix": [
+          364457,
+          0,
+          9152,
+          0
+        ]
+      },
+      "test": {
+        "AP": 0.021472664731627955,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49833118636642826,
+        "Weighted F1": 0.990031528994982,
+        "FPR": 0.0,
+        "matrix": [
+          325340,
+          0,
+          2179,
+          0
+        ]
+      },
+      "shifted": {
+        "AP": 0.0026376183800846413,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.4993294008880555,
+        "Weighted F1": 0.9959835909417043,
+        "FPR": 0.0,
+        "matrix": [
+          38347,
+          0,
+          103,
+          0
+        ]
+      },
+      "subgroup": {
+        "BENIGN": [
+          0,
+          325340
+        ],
+        "Infiltration": [
+          0,
+          36
+        ],
+        "Web Attack Brute Force": [
+          0,
+          1470
+        ],
+        "Web Attack Sql Injection": [
+          0,
+          21
+        ],
+        "Web Attack XSS": [
+          0,
+          652
+        ]
+      }
+    },
+    "MLP unweighted 42": {
+      "config": [
+        0.0004,
+        0.001
+      ],
+      "history": [
+        [
+          1,
+          0.2268201042579903,
+          0.023105421341986038
+        ],
+        [
+          2,
+          0.08096065976417147,
+          0.039660937324134934
+        ],
+        [
+          3,
+          0.06091333785178597,
+          0.07484035516132302
+        ],
+        [
+          4,
+          0.052312470404313784,
+          0.08864549596681047
+        ],
+        [
+          5,
+          0.04527534427585774,
+          0.08527943678718923
+        ],
+        [
+          6,
+          0.043949552160169,
+          0.07973453518990081
+        ],
+        [
+          7,
+          0.04023061261746448,
+          0.07474161552561107
+        ]
+      ],
+      "best_epoch": 4,
+      "params": 8257,
+      "pos_weight": 1.0,
+      "selection_ap": 0.08864549596681047,
+      "train_s": 5.160818999999719,
+      "latency_ms": 0.8259500000349362,
+      "cutoff": 1.00001,
+      "validation": {
+        "AP": 0.08864549596681047,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49380001246500993,
+        "Weighted F1": 0.963407579276517,
+        "FPR": 0.0,
+        "matrix": [
+          364457,
+          0,
+          9152,
+          0
+        ]
+      },
+      "test": {
+        "AP": 0.038215162888745255,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.49833118636642826,
+        "Weighted F1": 0.990031528994982,
+        "FPR": 0.0,
+        "matrix": [
+          325340,
+          0,
+          2179,
+          0
+        ]
+      },
+      "shifted": {
+        "AP": 0.0027654123235308116,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Macro F1": 0.4993294008880555,
+        "Weighted F1": 0.9959835909417043,
+        "FPR": 0.0,
+        "matrix": [
+          38347,
+          0,
+          103,
+          0
+        ]
+      },
+      "subgroup": {
+        "BENIGN": [
+          0,
+          325340
+        ],
+        "Infiltration": [
+          0,
+          36
+        ],
+        "Web Attack Brute Force": [
+          0,
+          1470
+        ],
+        "Web Attack Sql Injection": [
+          0,
+          21
+        ],
+        "Web Attack XSS": [
+          0,
+          652
+        ]
+      }
+    }
+  },
+  "trials": {
+    "Logistic Regression": [
+      [
+        "0.05",
+        0.045228996947131686,
+        0.5398719000004348
+      ],
+      [
+        "0.5",
+        0.051567852857564385,
+        1.0555813999999373
+      ],
+      [
+        "5",
+        0.05431591355308616,
+        2.0602804999998625
+      ]
+    ],
+    "Histogram Boosting": [
+      [
+        "depth=3, leaf=64",
+        0.09040412703701681,
+        2.026770299999953
+      ],
+      [
+        "depth=5, leaf=32",
+        0.12749786010283995,
+        2.373503300000266
+      ],
+      [
+        "depth=7, leaf=20",
+        0.092358166852155,
+        2.7589468999995006
+      ]
+    ],
+    "MLP": [
+      [
+        [
+          0.001,
+          0.0001
+        ],
+        0.07290357078078583,
+        3.6913769000002503
+      ],
+      [
+        [
+          0.0004,
+          0.001
+        ],
+        0.08483845365297205,
+        5.075284699999429
+      ],
+      [
+        [
+          0.002,
+          0.01
+        ],
+        0.08039147548521752,
+        2.9907030999993367
+      ]
+    ]
+  },
+  "errors": [
+    {
+      "type": "Missed SQL injection",
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "row": 90295,
+      "label": "Web Attack Sql Injection",
+      "features": {
+        "Flow Duration": 5006127.0,
+        "Total Fwd Packets": 4.0,
+        "Total Backward Packets": 4.0,
+        "Flow Packets/s": 1.59804176,
+        "Total Length of Fwd Packets": 447.0,
+        "Total Length of Bwd Packets": 530.0
+      },
+      "score": {
+        "MLP 42": 0.047530923038721085,
+        "Histogram Boosting": 0.031922155492795125,
+        "Logistic Regression": 0.004355513956397772
+      },
+      "pred": {
+        "MLP 42": false,
+        "Histogram Boosting": false,
+        "Logistic Regression": false
+      }
+    },
+    {
+      "type": "MLP and tree disagree on a true attack",
+      "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "row": 224708,
+      "label": "Infiltration",
+      "features": {
+        "Flow Duration": 56538478.0,
+        "Total Fwd Packets": 2.0,
+        "Total Backward Packets": 1.0,
+        "Flow Packets/s": 0.053061209,
+        "Total Length of Fwd Packets": 66.0,
+        "Total Length of Bwd Packets": 6.0
+      },
+      "score": {
+        "MLP 42": 0.6218381524085999,
+        "Histogram Boosting": 0.4349532827860462,
+        "Logistic Regression": 0.9999963045120239
+      },
+      "pred": {
+        "MLP 42": false,
+        "Histogram Boosting": true,
+        "Logistic Regression": false
+      }
+    },
+    {
+      "type": "MLP and tree disagree on a benign flow",
+      "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "row": 1567,
+      "label": "BENIGN",
+      "features": {
+        "Flow Duration": 1045432.0,
+        "Total Fwd Packets": 3.0,
+        "Total Backward Packets": 3.0,
+        "Flow Packets/s": 5.739254203,
+        "Total Length of Fwd Packets": 0.0,
+        "Total Length of Bwd Packets": 18.0
+      },
+      "score": {
+        "MLP 42": 0.6282602548599243,
+        "Histogram Boosting": 0.22357437168605104,
+        "Logistic Regression": 0.46122610569000244
+      },
+      "pred": {
+        "MLP 42": false,
+        "Histogram Boosting": true,
+        "Logistic Regression": false
+      }
+    },
+    {
+      "type": "Other missed attack",
+      "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "row": 66385,
+      "label": "Infiltration",
+      "features": {
+        "Flow Duration": 42664070.0,
+        "Total Fwd Packets": 5.0,
+        "Total Backward Packets": 6.0,
+        "Flow Packets/s": 0.257828191,
+        "Total Length of Fwd Packets": 141.0,
+        "Total Length of Bwd Packets": 291.0
+      },
+      "score": {
+        "MLP 42": 0.04678782448172569,
+        "Histogram Boosting": 0.009008025657484094,
+        "Logistic Regression": 0.00012073354446329176
+      },
+      "pred": {
+        "MLP 42": false,
+        "Histogram Boosting": false,
+        "Logistic Regression": false
+      }
+    }
+  ],
+  "shifted_counts": {
+    "BENIGN": 38347,
+    "Infiltration": 1,
+    "Web Attack Brute Force": 88,
+    "Web Attack Sql Injection": 7,
+    "Web Attack XSS": 7
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "logical_cpu": 16,
+    "pandas": "3.0.1",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "torch": "2.8.0+cpu",
+    "matplotlib": "3.11.2"
+  },
+  "sensitivity": {
+    "Logistic Regression": {
+      "1% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "2% cap": {
+        "cutoff": 0.675,
+        "validation": {
+          "precision": 0.0015391073177557016,
+          "recall": 0.001201923076923077,
+          "fpr": 0.019579813256433543,
+          "true_positives": 11,
+          "false_positives": 7136
+        },
+        "test": {
+          "precision": 0.0008741258741258741,
+          "recall": 0.002294630564479119,
+          "fpr": 0.017566238396754166,
+          "true_positives": 5,
+          "false_positives": 5715
+        },
+        "sql_alerts": 1
+      },
+      "5% cap": {
+        "cutoff": 0.5395,
+        "validation": {
+          "precision": 0.0014402736519938788,
+          "recall": 0.0017482517482517483,
+          "fpr": 0.030437061162222154,
+          "true_positives": 16,
+          "false_positives": 11093
+        },
+        "test": {
+          "precision": 0.001557852995326441,
+          "recall": 0.010096374483708122,
+          "fpr": 0.04333927583451159,
+          "true_positives": 22,
+          "false_positives": 14100
+        },
+        "sql_alerts": 1
+      },
+      "Fixed 0.5": {
+        "cutoff": 0.5,
+        "validation": {
+          "precision": 0.0008289296445964149,
+          "recall": 0.0017482517482517483,
+          "fpr": 0.05291707938110669,
+          "true_positives": 16,
+          "false_positives": 19286
+        },
+        "test": {
+          "precision": 0.0010704033474431957,
+          "recall": 0.010096374483708122,
+          "fpr": 0.06310628880555726,
+          "true_positives": 22,
+          "false_positives": 20531
+        },
+        "sql_alerts": 1
+      },
+      "Uncapped F1": {
+        "cutoff": 0.1205,
+        "validation": {
+          "precision": 0.1158063225290116,
+          "recall": 0.6324300699300699,
+          "fpr": 0.12125435922481939,
+          "true_positives": 5788,
+          "false_positives": 44192
+        },
+        "test": {
+          "precision": 0.041503895224116516,
+          "recall": 0.8435061955025241,
+          "fpr": 0.13046966250691583,
+          "true_positives": 1838,
+          "false_positives": 42447
+        },
+        "sql_alerts": 2
+      }
+    },
+    "Histogram Boosting": {
+      "1% cap": {
+        "cutoff": 0.19,
+        "validation": {
+          "precision": 0.016577060931899642,
+          "recall": 0.004042832167832168,
+          "fpr": 0.0060226583657331315,
+          "true_positives": 37,
+          "false_positives": 2195
+        },
+        "test": {
+          "precision": 0.2254735308402137,
+          "recall": 0.8522257916475448,
+          "fpr": 0.019607180180734003,
+          "true_positives": 1857,
+          "false_positives": 6379
+        },
+        "sql_alerts": 8
+      },
+      "2% cap": {
+        "cutoff": 0.078,
+        "validation": {
+          "precision": 0.01676963812886143,
+          "recall": 0.010380244755244756,
+          "fpr": 0.015283010067031227,
+          "true_positives": 95,
+          "false_positives": 5570
+        },
+        "test": {
+          "precision": 0.18584070796460178,
+          "recall": 0.8577329050022946,
+          "fpr": 0.025167517059076657,
+          "true_positives": 1869,
+          "false_positives": 8188
+        },
+        "sql_alerts": 11
+      },
+      "5% cap": {
+        "cutoff": 0.0175,
+        "validation": {
+          "precision": 0.040252774680048856,
+          "recall": 0.08282342657342658,
+          "fpr": 0.04958884038446237,
+          "true_positives": 758,
+          "false_positives": 18073
+        },
+        "test": {
+          "precision": 0.11323763955342903,
+          "recall": 0.9123451124368976,
+          "fpr": 0.047851478453310385,
+          "true_positives": 1988,
+          "false_positives": 15568
+        },
+        "sql_alerts": 19
+      },
+      "Fixed 0.5": {
+        "cutoff": 0.5,
+        "validation": {
+          "precision": 0.041666666666666664,
+          "recall": 0.0027316433566433565,
+          "fpr": 0.0015776895491100458,
+          "true_positives": 25,
+          "false_positives": 575
+        },
+        "test": {
+          "precision": 0.24300081543897797,
+          "recall": 0.8205598898577329,
+          "fpr": 0.017120550808385072,
+          "true_positives": 1788,
+          "false_positives": 5570
+        },
+        "sql_alerts": 5
+      },
+      "Uncapped F1": {
+        "cutoff": 0.011,
+        "validation": {
+          "precision": 0.19918372808778267,
+          "recall": 0.6505681818181818,
+          "fpr": 0.06568127378538484,
+          "true_positives": 5954,
+          "false_positives": 23938
+        },
+        "test": {
+          "precision": 0.0869337522911757,
+          "recall": 0.914180816888481,
+          "fpr": 0.06430810844040082,
+          "true_positives": 1992,
+          "false_positives": 20922
+        },
+        "sql_alerts": 19
+      }
+    },
+    "MLP 42": {
+      "1% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "2% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "5% cap": {
+        "cutoff": 0.28350000000000003,
+        "validation": {
+          "precision": 0.18877189669011757,
+          "recall": 0.43684440559440557,
+          "fpr": 0.047141363727408174,
+          "true_positives": 3998,
+          "false_positives": 17181
+        },
+        "test": {
+          "precision": 0.0018893009586453012,
+          "recall": 0.012391005048187242,
+          "fpr": 0.04384336386549456,
+          "true_positives": 27,
+          "false_positives": 14264
+        },
+        "sql_alerts": 2
+      },
+      "Fixed 0.5": {
+        "cutoff": 0.5,
+        "validation": {
+          "precision": 0.002062564455139223,
+          "recall": 0.0026223776223776225,
+          "fpr": 0.03186109746828844,
+          "true_positives": 24,
+          "false_positives": 11612
+        },
+        "test": {
+          "precision": 0.0010156408693885843,
+          "recall": 0.004589261128958238,
+          "fpr": 0.030232987028954324,
+          "true_positives": 10,
+          "false_positives": 9836
+        },
+        "sql_alerts": 2
+      },
+      "Uncapped F1": {
+        "cutoff": 0.28350000000000003,
+        "validation": {
+          "precision": 0.18877189669011757,
+          "recall": 0.43684440559440557,
+          "fpr": 0.047141363727408174,
+          "true_positives": 3998,
+          "false_positives": 17181
+        },
+        "test": {
+          "precision": 0.0018893009586453012,
+          "recall": 0.012391005048187242,
+          "fpr": 0.04384336386549456,
+          "true_positives": 27,
+          "false_positives": 14264
+        },
+        "sql_alerts": 2
+      }
+    },
+    "MLP 1024": {
+      "1% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "2% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "5% cap": {
+        "cutoff": 0.326,
+        "validation": {
+          "precision": 0.0009574228429826537,
+          "recall": 0.0018575174825174825,
+          "fpr": 0.04867240854202279,
+          "true_positives": 17,
+          "false_positives": 17739
+        },
+        "test": {
+          "precision": 0.002130009466708741,
+          "recall": 0.012391005048187242,
+          "fpr": 0.03887932624331469,
+          "true_positives": 27,
+          "false_positives": 12649
+        },
+        "sql_alerts": 3
+      },
+      "Fixed 0.5": {
+        "cutoff": 0.5,
+        "validation": {
+          "precision": 0.000937520926806402,
+          "recall": 0.0015297202797202797,
+          "fpr": 0.040934870231604824,
+          "true_positives": 14,
+          "false_positives": 14919
+        },
+        "test": {
+          "precision": 0.0009195402298850574,
+          "recall": 0.0036714089031665903,
+          "fpr": 0.026716665642097497,
+          "true_positives": 8,
+          "false_positives": 8692
+        },
+        "sql_alerts": 2
+      },
+      "Uncapped F1": {
+        "cutoff": 0.0635,
+        "validation": {
+          "precision": 0.14392778061659,
+          "recall": 0.6463068181818182,
+          "fpr": 0.09653264994224284,
+          "true_positives": 5915,
+          "false_positives": 35182
+        },
+        "test": {
+          "precision": 0.05635187889263045,
+          "recall": 0.8678292794860027,
+          "fpr": 0.09733202188479745,
+          "true_positives": 1891,
+          "false_positives": 31666
+        },
+        "sql_alerts": 9
+      }
+    },
+    "MLP 2026": {
+      "1% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "2% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "5% cap": {
+        "cutoff": 0.612,
+        "validation": {
+          "precision": 0.0009798432250839866,
+          "recall": 0.0015297202797202797,
+          "fpr": 0.03916511412869008,
+          "true_positives": 14,
+          "false_positives": 14274
+        },
+        "test": {
+          "precision": 0.0012694382735639479,
+          "recall": 0.0036714089031665903,
+          "fpr": 0.019345915042724534,
+          "true_positives": 8,
+          "false_positives": 6294
+        },
+        "sql_alerts": 1
+      },
+      "Fixed 0.5": {
+        "cutoff": 0.5,
+        "validation": {
+          "precision": 0.0008134805345729227,
+          "recall": 0.0015297202797202797,
+          "fpr": 0.04718252084608061,
+          "true_positives": 14,
+          "false_positives": 17196
+        },
+        "test": {
+          "precision": 0.0028470561439471586,
+          "recall": 0.011473152822395595,
+          "fpr": 0.026913382922481098,
+          "true_positives": 25,
+          "false_positives": 8756
+        },
+        "sql_alerts": 1
+      },
+      "Uncapped F1": {
+        "cutoff": 0.2455,
+        "validation": {
+          "precision": 0.14167291956980027,
+          "recall": 0.43323863636363635,
+          "fpr": 0.06591175364995047,
+          "true_positives": 3965,
+          "false_positives": 24022
+        },
+        "test": {
+          "precision": 0.0016926399346290785,
+          "recall": 0.01330885727397889,
+          "fpr": 0.05257269318251675,
+          "true_positives": 29,
+          "false_positives": 17104
+        },
+        "sql_alerts": 1
+      }
+    },
+    "MLP unweighted 42": {
+      "1% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "2% cap": {
+        "cutoff": 1.00001,
+        "validation": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "test": {
+          "precision": null,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "true_positives": 0,
+          "false_positives": 0
+        },
+        "sql_alerts": 0
+      },
+      "5% cap": {
+        "cutoff": 0.089,
+        "validation": {
+          "precision": 0.0026307135810588623,
+          "recall": 0.005244755244755245,
+          "fpr": 0.04993181637339933,
+          "true_positives": 48,
+          "false_positives": 18198
+        },
+        "test": {
+          "precision": 0.0027305187985717286,
+          "recall": 0.011932078935291418,
+          "fpr": 0.029187926476916457,
+          "true_positives": 26,
+          "false_positives": 9496
+        },
+        "sql_alerts": 1
+      },
+      "Fixed 0.5": {
+        "cutoff": 0.5,
+        "validation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "fpr": 0.008258861813602154,
+          "true_positives": 0,
+          "false_positives": 3010
+        },
+        "test": {
+          "precision": 0.0015003750937734434,
+          "recall": 0.0009178522257916476,
+          "fpr": 0.004091104690477654,
+          "true_positives": 2,
+          "false_positives": 1331
+        },
+        "sql_alerts": 1
+      },
+      "Uncapped F1": {
+        "cutoff": 0.0725,
+        "validation": {
+          "precision": 0.1710922058949901,
+          "recall": 0.43509615384615385,
+          "fpr": 0.05293354222857566,
+          "true_positives": 3982,
+          "false_positives": 19292
+        },
+        "test": {
+          "precision": 0.0025118615685180016,
+          "recall": 0.012391005048187242,
+          "fpr": 0.03295629187926477,
+          "true_positives": 27,
+          "false_positives": 10722
+        },
+        "sql_alerts": 1
+      }
+    }
+  },
+  "sensitivity_protocol": {
+    "threshold_source": "Tuesday validation only",
+    "test_status": "Thursday follow-up is exploratory",
+    "selection": "Highest attack F1 at each cap; ties favor more true positives, fewer false positives, then higher cutoff.",
+    "benchmark_timings": "Original run. Model metrics and operating points were reproduced before adding the follow-up."
+  }
+}
