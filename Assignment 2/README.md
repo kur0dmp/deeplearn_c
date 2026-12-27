@@ -32,3 +32,12 @@ python logs.py
 
 run the notebooks again to refresh the tables. see appendix b for the screenshot split and ai disclosure.
 
+## HDFS anomaly detection (Tasks 4 and 5)
+
+Of 22,500 test blocks, 858 had event sequences absent from training. The GRU achieved an average precision (AP) of 0.97388 on these blocks and 0.99172 on the full test set.
+
+**Event order.** Shuffling only the events retained by the model preserved their counts but cut AP to 0.05039. This drop shows that the GRU relied heavily on event order. Shuffling full sequences before truncation yielded an AP of 0.04941.
+
+**Missed anomaly.** Block `blk_8486131247779487439` scored 0.35162, below the alert threshold of 0.91464. Its final event, `E20` (a block deletion error), was event 29. The encoder kept only the first 28 events, so the GRU never saw the error. We did not test whether including it would have triggered an alert.
+
+**Alert forecast.** The GRU raised 650 alerts (645 true positives and 5 false positives) across 22,500 test blocks. At the same alert rate, we expect about 289 alerts per 10,000 blocks.
