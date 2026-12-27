@@ -1,0 +1,6 @@
+url,intent,score,alert
+https://library.example/reading,legitimate,1.0,1
+https://museum.example/exhibits,legitimate,1.0,1
+https://garden.example/seasons,legitimate,1.0,1
+https://campus.example/timetable,legitimate,1.0,1
+https://science.example/astronomy,legitimate,1.0,1

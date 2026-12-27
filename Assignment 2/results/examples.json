@@ -1,0 +1,106 @@
+[
+  {
+    "block": "blk_-1754560318630976998",
+    "events": [
+      "E5",
+      "E5",
+      "E22",
+      "E7"
+    ],
+    "score": 0.9999455213546753,
+    "detected": true,
+    "templates": {
+      "E5": "[*]Receiving block[*]src:[*]dest:[*]",
+      "E22": "[*]BLOCK* NameSystem[*]allocateBlock:[*]",
+      "E7": "[*]writeBlock[*]received exception[*]"
+    }
+  },
+  {
+    "block": "blk_5530523983338904827",
+    "events": [
+      "E22",
+      "E5",
+      "E5",
+      "E5",
+      "E26",
+      "E26",
+      "E26",
+      "E11",
+      "E9",
+      "E11",
+      "E9",
+      "E11",
+      "E9",
+      "E2",
+      "E23",
+      "E23",
+      "E23",
+      "E21",
+      "E21",
+      "E28",
+      "E26",
+      "E21"
+    ],
+    "score": 0.9998875856399536,
+    "detected": true,
+    "templates": {
+      "E22": "[*]BLOCK* NameSystem[*]allocateBlock:[*]",
+      "E5": "[*]Receiving block[*]src:[*]dest:[*]",
+      "E26": "[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*]",
+      "E11": "[*]PacketResponder[*]for block[*]terminating[*]",
+      "E9": "[*]Received block[*]of size[*]from[*]",
+      "E2": "[*]Verification succeeded for[*]",
+      "E23": "[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*]",
+      "E21": "[*]Deleting block[*]file[*]",
+      "E28": "[*]BLOCK* NameSystem[*]addStoredBlock: addStoredBlock request received for[*]on[*]size[*]But it does not belong to any file[*]"
+    }
+  },
+  {
+    "block": "blk_8486131247779487439",
+    "events": [
+      "E22",
+      "E5",
+      "E5",
+      "E5",
+      "E26",
+      "E26",
+      "E26",
+      "E11",
+      "E9",
+      "E11",
+      "E9",
+      "E11",
+      "E9",
+      "E3",
+      "E3",
+      "E4",
+      "E3",
+      "E3",
+      "E4",
+      "E3",
+      "E4",
+      "E3",
+      "E23",
+      "E23",
+      "E23",
+      "E21",
+      "E21",
+      "E21",
+      "E20"
+    ],
+    "score": 0.35162293910980225,
+    "detected": false,
+    "templates": {
+      "E22": "[*]BLOCK* NameSystem[*]allocateBlock:[*]",
+      "E5": "[*]Receiving block[*]src:[*]dest:[*]",
+      "E26": "[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*]",
+      "E11": "[*]PacketResponder[*]for block[*]terminating[*]",
+      "E9": "[*]Received block[*]of size[*]from[*]",
+      "E3": "[*]Served block[*]to[*]",
+      "E4": "[*]Got exception while serving[*]to[*]",
+      "E23": "[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*]",
+      "E21": "[*]Deleting block[*]file[*]",
+      "E20": "[*]Unexpected error trying to delete block[*]BlockInfo not found in volumeMap[*]"
+    }
+  }
+]
